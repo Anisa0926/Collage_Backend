@@ -1,2 +1,1 @@
-# Collage_Backend
-Builded Backend For College  Management System App which can handle students,teachers and courses with registration and logon page
+day by day session work
